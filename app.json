@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "JOY MOBILE EXPRESS",
+    "slug": "joy-mobile-express",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.joymobileexpress.app",
+      "versionCode": 1
+    }
+  }
+}
